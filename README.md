@@ -1,6 +1,6 @@
 
 
-### Data Scientist | Data Engineer | ML Engineer | Developer | Analytic 
+### Data Scientist | Data Engineer | ML Engineer | GO Developer | Analytic 
 ```
 .................................................................:-+***+:...........................
 .....................................................:::----:::.+##%%%%%%*..........................
